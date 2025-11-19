@@ -52,7 +52,7 @@ const Agence = () => {
   });
 
   return (
-    <div c>
+    <div className="parent">
       <div className="section1  relative py-1">
         <div
           ref={imageDivRef}
@@ -66,15 +66,15 @@ const Agence = () => {
         </div>
 
         <div className="relative font-[font2]">
-          <div className="mt-[55vh]">
+          <div className="lg:mt-[55vh] mt-[60vh] ">
             <h1 className="text-[20vw] text-center uppercase leading-[18vw]">
               SEVEN7Y <br />
               TWO
             </h1>
           </div>
 
-          <div className="pl-[38%] mt-4">
-            <p className="text-6xl font-[font]">
+          <div className="lg:pl-[38%] p-3 mt-4">
+            <p className="lg:text-6xl text-xl leading-tight font-[font]">
               {" "}
               &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
               &nbsp; &nbsp; We're inquisitive and open-minded, and we make sure

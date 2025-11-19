@@ -7,7 +7,7 @@ import FullScreenNav from "./components/Navigation/FullScreenNav";
 
 const App = () => {
   return (
-    <div className="">
+    <div className="overflow-x-hidden">
       <Navbar />
       <FullScreenNav />
       <Routes>
