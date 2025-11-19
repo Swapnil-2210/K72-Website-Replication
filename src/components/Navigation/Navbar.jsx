@@ -4,13 +4,13 @@ import { Link } from "react-router-dom";
 
 const Navbar = () => {
   const navGreenRef = useRef(null);
-  const [navOpen, setNavOpen] = useContext(NavbarContext);
+  const [_, setNavOpen] = useContext(NavbarContext);
   return (
     <div className="z-4 flex fixed top-0 w-full items-start justify-between">
       <div className="lg:p-5 p-2">
         <div className=" lg:w-36 w-20 p-2 border-2 border-black rounded">
           <Link to="/">
-            <svg
+            <svg 
               className="w-full "
               xmlns="http://www.w3.org/2000/svg"
               viewBox="0 0 103 44"

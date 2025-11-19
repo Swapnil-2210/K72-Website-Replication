@@ -1,6 +1,5 @@
-import  { createContext, useState } from "react";
-
-export const NavbarContext = createContext();
+import { useState } from "react";
+import { NavbarContext } from "./NavbarContext";
 
 const NavContext = ({ children }) => {
   const [navOpen, setNavOpen] = useState(false);
